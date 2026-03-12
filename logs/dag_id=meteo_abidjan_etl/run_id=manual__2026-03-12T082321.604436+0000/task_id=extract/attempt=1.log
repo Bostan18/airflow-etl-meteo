@@ -1,0 +1,19 @@
+[2026-03-12T08:23:34.663+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-12T08:23:35.523+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: meteo_abidjan_etl.extract manual__2026-03-12T08:23:21.604436+00:00 [queued]>
+[2026-03-12T08:23:35.715+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: meteo_abidjan_etl.extract manual__2026-03-12T08:23:21.604436+00:00 [queued]>
+[2026-03-12T08:23:35.720+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-03-12T08:23:35.946+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): extract> on 2026-03-12 08:23:21.604436+00:00
+[2026-03-12T08:23:36.405+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'meteo_abidjan_etl', 'extract', 'manual__2026-03-12T08:23:21.604436+00:00', '--job-id', '14', '--raw', '--subdir', 'DAGS_FOLDER/dag_meteo_abidjan.py', '--cfg-path', '/tmp/tmpmr5dj0rv']
+[2026-03-12T08:23:36.506+0000] {standard_task_runner.py:91} INFO - Job 14: Subtask extract
+[2026-03-12T08:23:36.524+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=1686) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-03-12T08:23:36.534+0000] {standard_task_runner.py:63} INFO - Started process 1688 to run task
+[2026-03-12T08:23:37.566+0000] {task_command.py:426} INFO - Running <TaskInstance: meteo_abidjan_etl.extract manual__2026-03-12T08:23:21.604436+00:00 [running]> on host 2183f1293959
+[2026-03-12T08:23:39.074+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='timite' AIRFLOW_CTX_DAG_ID='meteo_abidjan_etl' AIRFLOW_CTX_TASK_ID='extract' AIRFLOW_CTX_EXECUTION_DATE='2026-03-12T08:23:21.604436+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-12T08:23:21.604436+00:00'
+[2026-03-12T08:23:39.100+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-12T08:23:48.367+0000] {logging_mixin.py:188} INFO - ✅ Extract OK — 7 jours récupérés
+[2026-03-12T08:23:48.372+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-03-12T08:23:48.377+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-12T08:23:48.412+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=meteo_abidjan_etl, task_id=extract, run_id=manual__2026-03-12T08:23:21.604436+00:00, execution_date=20260312T082321, start_date=20260312T082335, end_date=20260312T082348
+[2026-03-12T08:23:48.500+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-03-12T08:23:48.569+0000] {taskinstance.py:3498} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-03-12T08:23:48.579+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

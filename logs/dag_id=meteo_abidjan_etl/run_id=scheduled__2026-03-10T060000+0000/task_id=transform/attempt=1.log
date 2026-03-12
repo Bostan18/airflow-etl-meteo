@@ -1,0 +1,19 @@
+[2026-03-11T18:42:31.364+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-11T18:42:31.436+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: meteo_abidjan_etl.transform scheduled__2026-03-10T06:00:00+00:00 [queued]>
+[2026-03-11T18:42:31.456+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: meteo_abidjan_etl.transform scheduled__2026-03-10T06:00:00+00:00 [queued]>
+[2026-03-11T18:42:31.458+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-03-11T18:42:31.494+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): transform> on 2026-03-10 06:00:00+00:00
+[2026-03-11T18:42:31.535+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=497) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-03-11T18:42:31.533+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'meteo_abidjan_etl', 'transform', 'scheduled__2026-03-10T06:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/dag_meteo_abidjan.py', '--cfg-path', '/tmp/tmpp1sqe_fg']
+[2026-03-11T18:42:31.539+0000] {standard_task_runner.py:63} INFO - Started process 499 to run task
+[2026-03-11T18:42:31.542+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask transform
+[2026-03-11T18:42:31.783+0000] {task_command.py:426} INFO - Running <TaskInstance: meteo_abidjan_etl.transform scheduled__2026-03-10T06:00:00+00:00 [running]> on host 2183f1293959
+[2026-03-11T18:42:32.149+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='timite' AIRFLOW_CTX_DAG_ID='meteo_abidjan_etl' AIRFLOW_CTX_TASK_ID='transform' AIRFLOW_CTX_EXECUTION_DATE='2026-03-10T06:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-03-10T06:00:00+00:00'
+[2026-03-11T18:42:32.156+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-11T18:42:32.774+0000] {logging_mixin.py:188} INFO - ✅ Transform OK — 7 lignes, 2 alerte(s)
+[2026-03-11T18:42:32.775+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-03-11T18:42:32.776+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-11T18:42:32.813+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=meteo_abidjan_etl, task_id=transform, run_id=scheduled__2026-03-10T06:00:00+00:00, execution_date=20260310T060000, start_date=20260311T184231, end_date=20260311T184232
+[2026-03-11T18:42:32.904+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-03-11T18:42:32.976+0000] {taskinstance.py:3498} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-03-11T18:42:32.983+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
